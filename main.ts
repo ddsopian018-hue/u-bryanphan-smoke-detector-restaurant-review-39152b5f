@@ -1,9 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/* Hinge: invert the one-star default — five stars for the smoke-filled ambience, none for the dinner, ending on the detector blamed like it was the fire. */
+/* Hinge (v2, changed from v1's star-rating frame): the detector as an overworked employee resigning on the spot — three alarms before the starters, a menu fanned at it instead of a window opened, then its battery pulled for "ruining the vibe"; the sting lands in the last words. */
 const line =
-  "Five stars for ambience, none for dinner: garlic bread cremated, chicken still smoking, chef on a chair fanning me with a tea towel for 6 minutes like I was the fire.";
+  "I resign, effective immediately: three alarms before the starters, the chef fanned me with a menu instead of opening a window, then pulled my battery for ruining the vibe.";
 
 if (line.length > 180 || line.includes("\n")) {
   throw new Error(`entry must be one line of at most 180 chars, got ${line.length}`);

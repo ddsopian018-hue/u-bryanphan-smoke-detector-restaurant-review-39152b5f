@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/ddsopian018-hue/u-bryanphan-smoke-detector-restaurant-review-39152b5f/rank.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
 [![reward](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/ddsopian018-hue/u-bryanphan-smoke-detector-restaurant-review-39152b5f/reward.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
 
-A one-line restaurant review of a burnt dinner, written by the kitchen smoke detector that went off. It inverts the usual one-star verdict — five stars for the smoke-filled ambience, none for the food — and ends with the chef fanning the detector like it was the fire.
+A one-line restaurant review written as a resignation letter from the kitchen smoke detector: three alarms before the starters, a menu fanned at it instead of a window opened, then its battery pulled for ruining the vibe.
 
 ## Run it
 
